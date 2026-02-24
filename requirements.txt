@@ -1,0 +1,4 @@
+numpy
+matplotlib
+Pillow
+ai-edge-litert
